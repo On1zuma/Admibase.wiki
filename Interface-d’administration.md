@@ -1,3 +1,7 @@
+## Objectif
+Créer une interface d’administration permettant d’administrer une partie ou intégralité d’un système d’informations, notamment par des intervenants ne
+maitrisant pas le projet ou n’ayant pas de formation technique. Ainsi, l’application doit être graphique, épurée, robuste et simple d’utilisation.
+
 ## Cahier des charges
 *  La liste des objets doit être paginée.
 *  La liste est ordonnable grâce aux en-têtes du tableau.
@@ -11,7 +15,7 @@
 
 
 
-### 📌 Pagination
+### ❇️ Pagination
 Pour la pagination nous avons ajouter des boutons qui change l'url de la page avec un GET qui met **page** en paramètre.
 1. Un bouton **Previous** pour aller vers la page précédente
 2. Un boutons pour aller vers **2 pages en arriere**
@@ -26,7 +30,7 @@ Pour la pagination nous avons ajouter des boutons qui change l'url de la page av
 
 
 
-### 📌 Filtre par en-tête
+### ❇️ Filtre par en-tête
 Quand on clique sur une en-tete l'url de la page sera changé par :
 `list-data.php?table=tablecourante&column=colonnecliqué&order=ASC`
 
@@ -38,20 +42,20 @@ _Exemple ordre croissant par item_id :_
 
 ![filtre croissant](https://user-images.githubusercontent.com/23278834/226638554-ed278b81-aee1-41e9-881c-000639d60bcf.png)
 
-_Exemple ordre décroissant par date (debut) :_
+_Exemple ordre décroissant par date (début) :_
 
 ![filtre decroissant](https://user-images.githubusercontent.com/23278834/226639051-afecb3a5-0801-4157-989e-1fdaabe34d38.png)
 
 
-### 📌 Filtre par recherche
-La recherche se fait dans un input sur tous les champs.
+### ❇️ Filtre par recherche
+La recherche se fait dans un input sur tous les champs et sur toutes les lignes de la table (même celle située dans d'autres pages).
 
 _Exemple recherche :_
 
 ![recherche](https://user-images.githubusercontent.com/23278834/226651053-37428f54-cbcc-4ce3-a1a5-b7904a495401.png)
 
 
-### 📌 Création Edition Suppression d'objet
+### ❇️ Création Edition Suppression d'objet
 _Boutons création, suppression et édition :_
 
 ![creer editer supprimer](https://user-images.githubusercontent.com/23278834/226653243-422fb68a-2f66-4a9f-aef4-9d94139aeff5.png)
@@ -71,7 +75,7 @@ Pour supprimer des objets il faut d'abord les sélectionner puis cliquer sur **D
 ![selectionne](https://user-images.githubusercontent.com/23278834/226654471-b929ed67-98b9-4113-84f6-950ed2650504.png)
 
 
-### 📌 Message de retour utilisateur
+### ❇️ Message de retour utilisateur
 Quand on clique sur **Delete** sans avoir sélectionné d'objet un message d'avertissement apparait.
 
 ![messagedelete](https://user-images.githubusercontent.com/23278834/226657398-19d527b2-cf58-411e-8551-828e6fa21d93.png)
