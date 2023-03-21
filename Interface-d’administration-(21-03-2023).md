@@ -6,3 +6,6 @@
 * **Dynamic CRUD** : Users can create, read, update, and delete data dynamically.
 * **Column Filters and Search Bar** : Users can filter and search for specific data within columns.
 * **Pagination** : Data is organized into pages for easier navigation and faster loading.
+
+
+![admibase list data](https://user-images.githubusercontent.com/23278834/226628755-616c7d82-1da3-432f-bd55-1c0a664bfd12.png)
