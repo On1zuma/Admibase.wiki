@@ -13,6 +13,10 @@ maitrisant pas le projet ou n’ayant pas de formation technique. Ainsi, l’app
 
 ## Travail effectué
 
+### ❇️ Login/Logout
+En remplissant le formulaire ci-dessous une requête à la base MySQL est effectué pour vérifier si l'utilisateur entré existe, et, en cas de succès, nous sommes redirigé vers la pages de visualisation des tables dont cet utilisateur à le droit d'accéder.
+
+![admibaselogin$](https://user-images.githubusercontent.com/23278834/226662113-0d8a50ff-e3eb-463e-a859-73dfea8f6377.png)
 
 
 ### ❇️ Pagination
