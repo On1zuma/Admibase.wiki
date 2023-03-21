@@ -26,14 +26,14 @@ maitrisant pas le projet ou n’ayant pas de formation technique. Ainsi, l’app
 ## Travail effectué
 
 ### #️⃣ Login/Logout
-En remplissant le formulaire ci-dessous une requête à la base MySQL est effectué pour vérifier si l'utilisateur entré existe, et, en cas de succès, l'ID de l'utilisateur est enregistrer en SESSION et nous sommes redirigé vers la pages de visualisation des tables dont cet utilisateur à le droit d'accéder.
+En remplissant le formulaire ci-dessous une requête à la base MySQL est effectué pour vérifier si l'utilisateur entré existe, et, en cas de succès, l'ID de l'utilisateur est enregistré en SESSION et nous sommes redirigé vers la pages de visualisation des tables dont cet utilisateur à le droit d'accéder.
 
 ![admibaselogin$](https://user-images.githubusercontent.com/23278834/226662113-0d8a50ff-e3eb-463e-a859-73dfea8f6377.png)
 
 
 
 ### #️⃣ Pagination
-Pour la pagination nous avons ajouter des boutons qui change l'url de la page avec un GET qui met **page** en paramètre.
+Pour la pagination nous avons ajouté des boutons qui change l'url de la page avec un GET qui met **page** en paramètre.
 1. Un bouton **Previous** pour aller vers la page précédente
 2. Un boutons pour aller vers **2 pages en arriere**
 3. Un bouton pour aller vers **1 page en arriere**
@@ -48,7 +48,7 @@ Pour la pagination nous avons ajouter des boutons qui change l'url de la page av
 
 
 ### #️⃣ Filtre par en-tête
-Quand on clique sur une en-tete l'url de la page sera changé par :
+Quand on clique sur une en-tête l'url de la page sera changé par :
 `list-data.php?table=tablecourante&column=colonnecliqué&order=ASC`
 
 > ASC = Ascendant
@@ -84,7 +84,7 @@ Pour créer un objet on clique sur **Create** puis on rempli le formulaire
 ![formcreation](https://user-images.githubusercontent.com/23278834/226656145-7b737f91-8530-4971-b603-c2698b771c4f.png)
 
 
-Pour editer un objet on clique sur **Edit** puis on modifie le formulaire
+Pour éditer un objet on clique sur **Edit** puis on modifie le formulaire
 
 ![image](https://user-images.githubusercontent.com/23278834/226655616-274c6b4b-062e-4f5e-89ea-132681ac3279.png)
 
@@ -96,7 +96,7 @@ Pour supprimer des objets il faut d'abord les sélectionner puis cliquer sur **D
 
 
 ### #️⃣ Message de retour utilisateur
-Quand on clique sur **Delete** sans avoir sélectionné d'objet un message **alert** apparait.
+Quand on clique sur **Delete** sans avoir sélectionné un objet, un message **alert** apparait.
 
 ![messagedelete](https://user-images.githubusercontent.com/23278834/226657398-19d527b2-cf58-411e-8551-828e6fa21d93.png)
 
