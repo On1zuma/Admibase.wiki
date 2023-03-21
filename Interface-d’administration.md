@@ -9,7 +9,7 @@
 
 ## Travail effectué
 ### ✅ Pagination
-Pour la pagination nous avons ajouter des boutons en bas de la page qui change l'url de la page avec un GET qui met **page** en paramètre.
+Pour la pagination nous avons ajouter des boutons qui change l'url de la page avec un GET qui met **page** en paramètre.
 1. Un bouton **Previous** pour aller vers la page précédente
 2. Un boutons pour aller vers **2 pages en arriere**
 3. Un bouton pour aller vers **1 page en arriere**
