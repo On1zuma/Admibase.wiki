@@ -1,1 +1,1 @@
-![Admibase Interface](https://drive.google.com/file/d/1De1BEajIhmNmBTazJBLIz60O8wYKDfpQ/view?usp=share_link)
+-
