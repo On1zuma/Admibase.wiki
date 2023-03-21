@@ -1,5 +1,5 @@
 ### What we have done so far :
-* **Authentication **: Users can log in and log out securely.
+* **Authentication**: Users can log in and log out securely.
 * **Session Management** : User sessions are tracked and managed securely.
 * **Dynamic Data Lists** : Users can view lists of data that are dynamically generated and updated.
 * **Dynamic Table Lists** : Users can view tables of data that are dynamically generated and updated.
