@@ -19,7 +19,7 @@ maitrisant pas le projet ou n’ayant pas de formation technique. Ainsi, l’app
 ## Info technique
 * Machine virtuel : **LAMP**
 * Base de donnée : **MySQL**
-* Langages utilisé pour l'interface : **HTML**, **CSS**, **PHP**, **Javascript**, **SQL**
+* Langages utilisés : **HTML**, **CSS**, **PHP**, **Javascript**, **SQL**
 * Design de l'interface : **Bootstrap**
 
 
