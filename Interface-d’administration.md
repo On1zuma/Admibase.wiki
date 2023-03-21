@@ -27,6 +27,7 @@ maitrisant pas le projet ou n’ayant pas de formation technique. Ainsi, l’app
 
 ### #️⃣ Login/Logout
 En remplissant le formulaire ci-dessous une requête à la base MySQL est effectué pour vérifier si l'utilisateur entré existe, et, en cas de succès, l'ID de l'utilisateur est enregistré en SESSION et nous sommes redirigé vers la pages de visualisation des tables dont cet utilisateur à le droit d'accéder.
+En cas de clique sur **logout** l'utilisateur est déconnecté et redirigé vers la page de login et la variable de SESSION est détruite.
 
 ![admibaselogin$](https://user-images.githubusercontent.com/23278834/226662113-0d8a50ff-e3eb-463e-a859-73dfea8f6377.png)
 
