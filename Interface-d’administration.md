@@ -102,4 +102,5 @@ Quand on clique sur **Delete** sans avoir sélectionné un objet, un message **a
 ![messagedelete](https://user-images.githubusercontent.com/23278834/226657398-19d527b2-cf58-411e-8551-828e6fa21d93.png)
 
 
-
+### #️⃣ Sécurité
+Si un utilisateur (malin) tente de modifier l'url du site pour accéder à une table dont il n'a pas accès, une vérification de droit sera effectué et l'utilisateur sera automatiquement redirigé vers la page de visualisation des tables.
