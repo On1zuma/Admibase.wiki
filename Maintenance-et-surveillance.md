@@ -18,7 +18,7 @@ serveur MySQL et de l’application en centralisant l’ensemble des fichiers de
 de manière à ce que l’accès à ces informations puisse être immédiat et constant.
 
 
-## Générateur de tuples
+## #️⃣ Générateur de tuples
 Le générateur de tuples que nous avons créé génère 500 000 tuples pour la table blessure_chevaux.
 Les autres tables ont été rempli grace à un générateur en ligne (onlinedatagenerator.com).
 
