@@ -20,7 +20,7 @@ de manière à ce que l’accès à ces informations puisse être immédiat et c
 
 ## Travail effectué
 ### #️⃣ Générateur de tuples
-Le générateur de tuples que nous avons créé génère 500 000 tuples pour la table blessure_chevaux et peut être lancer autant qu'on veut (vous pourrez le retrouver dans pubic/datagenerator.php).
+Le générateur de tuples que nous avons créé génère 500 000 tuples pour la table blessure_chevaux et peut être lancer autant de fois qu'on le souhaite (vous pourrez le retrouver dans pubic/datagenerator.php).
 Les autres tables (de 100 000 tuples) ont été rempli grâce à un générateur en ligne (onlinedatagenerator.com).
 
 ### #️⃣ Maintenance Surveillance
