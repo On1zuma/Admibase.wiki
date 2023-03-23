@@ -18,7 +18,13 @@ serveur MySQL et de l’application en centralisant l’ensemble des fichiers de
 de manière à ce que l’accès à ces informations puisse être immédiat et constant.
 
 
-## #️⃣ Générateur de tuples
-Le générateur de tuples que nous avons créé génère 500 000 tuples pour la table blessure_chevaux.
-Les autres tables ont été rempli grace à un générateur en ligne (onlinedatagenerator.com).
+## Travail effectué
+### #️⃣ Générateur de tuples
+Le générateur de tuples que nous avons créé génère 500 000 tuples pour la table blessure_chevaux (vous pourrez le retrouver dans pubic/datagenerator.php).
+Les autres tables (de 100 000 tuples) ont été rempli grâce à un générateur en ligne (onlinedatagenerator.com).
 
+### #️⃣ Maintenance Surveillance
+* fichier de journalisation
+* fichier de politique de surveillance
+* 2 fichiers d'inspection, d'optimisation et de défragmentation des tables myisam en MySQL eten myisam.
+Tous ces fichiers sont disponibles à la racine du projet
