@@ -16,27 +16,40 @@ doivent être prises en compte.
 
 ## Travail effectué
 
-### #️⃣ Sauvegardes et restauration associées
-* a. Sauvegarde logique avec mysqldump:
-Sauvegarde: `mysqldump -u utilisateur -p mot_de_passe --all-databases > backup.sql`
-Restauration: `mysql -u utilisateur -p mot_de_passe < backup.sql`
+### #️⃣ Sauvegarde 
+`mysqldump --opt gamedb > backup-gamedb.sql`
 
-* b. Sauvegarde physique avec mysqlpump:
-Sauvegarde: `mysqlpump -u utilisateur -p mot_de_passe --all-databases > backup.sql`
-Restauration: `mysql -u utilisateur -p mot_de_passe < backup.sql`
+Lancer le fichier une fois : `php sauvegarde_dump.php`
 
-* c. Sauvegarde avec XtraBackup (outil de Percona):
-Sauvegarde: `xtrabackup --backup --target-dir=/chemin/vers/backup --user=utilisateur --password=mot_de_passe`
-Restauration: `xtrabackup --prepare --target-dir=/chemin/vers/backup && xtrabackup --move-back --target-dir=/chemin/vers/backup`
+Pour une sauvegarde avec php voir : [Maintenance/sauvegarde_mysql.php](https://github.com/On1zuma/Admibase_SIBD/blob/main/Maintenance/sauvegarde_mysql.php)
 
-* d. Sauvegarde avec MySQL Enterprise Backup (solution payante):
-Sauvegarde: `mysqlbackup --user=utilisateur --password=mot_de_passe backup`
-Restauration: `mysqlbackup --user=utilisateur --password=mot_de_passe copy-back-and-apply-log`
+### #️⃣ Restauration
+`mysql -u tache_automatisee -ptacheAutosecurite -e "source /patch/backup-file.sql" game_db`
 
-### #️⃣ Mettre en place des tâches automatisées
-Utilisez cron pour Linux ou Task Scheduler pour Windows. Voici un exemple avec cron:
-* a. Ouvrez le fichier crontab: `crontab -e`
-* b. Ajoutez une ligne pour effectuer une sauvegarde quotidienne à minuit avec mysqldump: `0 0 * * * mysqldump -u utilisateur -p mot_de_passe --all-databases > /chemin/vers/backup/backup-$(date +\%Y\%m\%d).sql`
+`crontab -e`
+
+`30 3 * * * /usr/bin/php /chemin/vers/le/SIBD/Maintenance/restaure_dump.php || logger -t restaure_dump` "La tâche cron a échoué"
+
+Pour une restauration avec php voir : [Maintenance/restaure_mysql.php](https://github.com/On1zuma/Admibase_SIBD/blob/main/Maintenance/restaure_mysql.php)
+
+### #️⃣ Réparer
+Inspecter
+`myisamchk -d -c -i -s`
+
+Réparer :
+`myisamchk -a -r –e`
+
+Optimiser, analyser :
+
+`myisamchk -a -d`
+
+`crontab -e`
+
+`0 3 * * * /usr/bin/php /chemin/vers/le/repair_myisamchk.php || logger -t repair_myisamchk "La tâche cron a échoué"`
+
+Pour une réparation moyenne (plutôt rapide) avec mysql voir : [Maintenance/repair_mysql__medium.php](https://github.com/On1zuma/Admibase_SIBD/blob/main/Maintenance/repair_mysql__medium.php)
+
+Pour une grosse réparation (plutôt longue) avec mysql voir : [Maintenance/repair_mysql_extended.php](https://github.com/On1zuma/Admibase_SIBD/blob/main/Maintenance/repair_mysql_extended.php)
 
 ### #️⃣ Mise en place d'un système de réplication MySQL avec un esclave unique
 * a. Configurez le serveur maître en modifiant le fichier my.cnf: server-id = 1 log-bin = mysql-bin binlog-do-db = nom_de_la_base_de_donnees
@@ -57,3 +70,19 @@ Arrêtez le serveur MySQL sur le serveur maître: `sudo systemctl stop mysql`
 * b. Effectuez une sauvegarde du serveur maître actuel
 * c. Transférez cette sauvegarde vers le nouveau serveur maître et restaurez-la
 * d. Configurez la réplication entre le nouveau
+
+### #️⃣ Politique de sécurité
+
+Écrire tables et fichiers de journalisation sur disque :
+`mysqladmin -u tache_automatisee -p tacheAutosecurite refresh`
+
+Surveillance des threads :
+`mysqladmin -u tache_automatisee -p tacheAutosecurite processlist`
+
+Surveillance des variables :
+
+`mysqladmin -u tache_automatisee -p tacheAutosecurite variables`
+
+`crontab -e`
+
+`0 1 * * * /usr/bin/php /chemin/vers/le/politique_surveillance.php || logger -t politique_surveillance "La tâche cron a échoué"`
