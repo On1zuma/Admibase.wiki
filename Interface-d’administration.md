@@ -58,11 +58,11 @@ Quand on clique sur une en-tête l'url de la page sera changé par :
 
 _Exemple ordre croissant par item_id :_
 
-![filtre croissant](https://user-images.githubusercontent.com/23278834/226638554-ed278b81-aee1-41e9-881c-000639d60bcf.png)
+![image](https://user-images.githubusercontent.com/96482486/228498206-1cd9d4f5-22cc-4553-a804-a3dd1487c055.png)
 
 _Exemple ordre décroissant par date (début) :_
 
-![filtre decroissant](https://user-images.githubusercontent.com/23278834/226639051-afecb3a5-0801-4157-989e-1fdaabe34d38.png)
+![image](https://user-images.githubusercontent.com/96482486/228498312-7f60c2ab-ad10-42f2-8e63-c96f56ec3feb.png)
 
 
 
