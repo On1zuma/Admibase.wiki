@@ -21,16 +21,16 @@ doivent être prises en compte.
 
 Lancer le fichier une fois : `php sauvegarde_dump.php`
 
-Pour une sauvegarde avec php voir : [Maintenance/sauvegarde_mysql.php](https://github.com/On1zuma/Admibase_SIBD/blob/main/Maintenance/sauvegarde_mysql.php)
+Pour une sauvegarde avec mysql php voir : [Maintenance/sauvegarde_mysql.php](https://github.com/On1zuma/Admibase_SIBD/blob/main/Maintenance/sauvegarde_mysql.php)
 
 ### #️⃣ Restauration
 `mysql -u tache_automatisee -ptacheAutosecurite -e "source /patch/backup-file.sql" game_db`
 
 `crontab -e`
 
-`30 3 * * * /usr/bin/php /chemin/vers/le/SIBD/Maintenance/restaure_dump.php || logger -t restaure_dump` "La tâche cron a échoué"
+`30 3 * * * /usr/bin/php /var/www/Admibase_SIBD/Maintenance/restaure_dump.sh || logger -t restaure_dump` "La tâche cron a échoué"
 
-Pour une restauration avec php voir : [Maintenance/restaure_mysql.php](https://github.com/On1zuma/Admibase_SIBD/blob/main/Maintenance/restaure_mysql.php)
+Pour une restauration avec mysql php voir : [Maintenance/restaure_mysql.php](https://github.com/On1zuma/Admibase_SIBD/blob/main/Maintenance/restaure_mysql.php)
 
 ### #️⃣ Réparer
 Inspecter
@@ -45,7 +45,7 @@ Optimiser, analyser :
 
 `crontab -e`
 
-`0 3 * * * /usr/bin/php /chemin/vers/le/repair_myisamchk.php || logger -t repair_myisamchk "La tâche cron a échoué"`
+`0 3 * * * /var/www/Admibase_SIBD/Maintenance/repair_myisamchk.sh|| logger -t repair_myisamchk "La tâche cron a échoué"`
 
 Pour une réparation moyenne (plutôt rapide) avec mysql voir : [Maintenance/repair_mysql__medium.php](https://github.com/On1zuma/Admibase_SIBD/blob/main/Maintenance/repair_mysql__medium.php)
 
@@ -85,4 +85,4 @@ Surveillance des variables :
 
 `crontab -e`
 
-`0 1 * * * /usr/bin/php /chemin/vers/le/politique_surveillance.php || logger -t politique_surveillance "La tâche cron a échoué"`
+`0 1 * * * /var/www/Admibase_SIBD/Maintenance/politique_surveillance.sh|| logger -t politique_surveillance "La tâche cron a échoué"`
