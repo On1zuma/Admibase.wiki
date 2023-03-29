@@ -28,7 +28,7 @@ Pour une sauvegarde avec mysql php voir : [Maintenance/sauvegarde_mysql.php](htt
 
 `crontab -e`
 
-`30 3 * * * /usr/bin/php /var/www/Admibase_SIBD/Maintenance/restaure_dump.sh || logger -t restaure_dump` "La tâche cron a échoué"
+`30 3 * * * /var/www/Admibase_SIBD/Maintenance/restaure_dump.sh || logger -t restaure_dump` "La tâche cron a échoué"
 
 Pour une restauration avec mysql php voir : [Maintenance/restaure_mysql.php](https://github.com/On1zuma/Admibase_SIBD/blob/main/Maintenance/restaure_mysql.php)
 
